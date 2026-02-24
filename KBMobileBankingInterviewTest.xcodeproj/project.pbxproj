@@ -27,6 +27,9 @@
 		58C17A4E2E2DF2F100E96417 /* KBMobileBankingInterviewTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KBMobileBankingInterviewTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		58C17A5B2E2DF2F200E96417 /* KBMobileBankingInterviewTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KBMobileBankingInterviewTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		58C17A652E2DF2F200E96417 /* KBMobileBankingInterviewTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KBMobileBankingInterviewTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		58C17A952E2E05AA00E96417 /* Readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Readme.md; sourceTree = "<group>"; };
+		58C17A962E2E07B100E96417 /* Example 1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Example 1.png"; sourceTree = "<group>"; };
+		58C17A972E2E07B100E96417 /* Example 2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Example 2.png"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +82,9 @@
 				58C17A5E2E2DF2F200E96417 /* KBMobileBankingInterviewTestTests */,
 				58C17A682E2DF2F200E96417 /* KBMobileBankingInterviewTestUITests */,
 				58C17A4F2E2DF2F100E96417 /* Products */,
+				58C17A952E2E05AA00E96417 /* Readme.md */,
+				58C17A962E2E07B100E96417 /* Example 1.png */,
+				58C17A972E2E07B100E96417 /* Example 2.png */,
 			);
 			sourceTree = "<group>";
 		};
